@@ -36,6 +36,12 @@ Minecraft-Server-Manager/
 ├── docs/
 │   ├── PROJECT_STRUCTURE.md
 │   └── ROADMAP.md
+├── src/
+│   └── README.md
+├── docs/
+│   ├── INSTALLATION.md
+│   ├── PROJECT_STRUCTURE.md
+│   └── ROADMAP.md
 └── screenshots/
     └── README.md
 ```
@@ -45,6 +51,7 @@ The layout may be extended when the actual source package is added. No applicati
 ## Documentation
 
 - [Project structure](docs/PROJECT_STRUCTURE.md)
+- [Installation status](docs/INSTALLATION.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Changelog](CHANGELOG.md)
 - [Contributing](CONTRIBUTING.md)
