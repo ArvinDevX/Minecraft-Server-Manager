@@ -1,0 +1,22 @@
+# Local runtime output
+*.log
+logs/
+Backups/
+backups/
+*.zip
+*.7z
+
+# Sensitive local configuration
+.env
+.env.*
+*.secret
+secrets/
+config.local.*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+Thumbs.db
+.DS_Store
